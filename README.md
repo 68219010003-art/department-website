@@ -24,3 +24,11 @@
 ```bash
 git clone [https://github.com/68219010003-art/department-website.git](https://github.com/68219010003-art/department-website.git)
 cd department-website
+
+| สมาชิก | ชื่อ-นามสกุล / บัญชี GitHub | งานที่รับผิดชอบ | Branch | ไฟล์หลัก |
+| :---: | :--- | :--- | :--- | :--- |
+| สมาชิก 1 |ชาคริต ชูชุมศรี| หัวหน้าทีม / ออกแบบและพัฒนาหน้าแรกและสไตล์ชีตกลาง | `feature-home` | `index.html`, `css/style.css` |
+| สมาชิก 2 | นายศุภณัฐ นาคฤทธิ์ | พัฒนาหน้าแนะนำหลักสูตร รายวิชา และแนวทางประกอบอาชีพ | `feature-course` | `course.html` |
+| สมาชิก 3 | พราวพรรณราย วุ่นแสง | พัฒนาหน้ากิจกรรม ข่าวประชาสัมพันธ์ และตัวกรองหมวดหมู่ | `feature-activities` | `activities.html` |
+| สมาชิก 4 | สุขณัฏฐา รักตะสิงห์ | ทดสอบเว็บไซต์ ตรวจสอบลิงก์ และจัดทำรายงานผลการทดสอบ | `test-website` | `TESTING.md` |
+| สมาชิก 5 |  บุญทวี สุขเสน | จัดทำเอกสารโครงการ `README.md` ตรวจสอบ Pull Request และรวบรวมหลักฐานส่งงาน | `docs-readme` | `README.md` |
